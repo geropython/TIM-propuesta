@@ -36,22 +36,22 @@ window.TIM_SERVICES = [
   },
   {
     name: "Drenaje linfático",
-    category: "body",
-    categoryLabel: "Corporales",
+    category: "massage",
+    categoryLabel: "Masajes",
     image: "drenaje-linfatico.jpg",
     description: "Maniobras suaves y rítmicas orientadas a acompañar el drenaje linfático y aliviar la sensación de pesadez. Consultá si es adecuado para vos."
   },
   {
     name: "Circulatorio",
-    category: "body",
-    categoryLabel: "Corporales",
+    category: "massage",
+    categoryLabel: "Masajes",
     image: "circulatorio.jpg",
     description: "Técnica de masaje enfocada en estimular la circulación periférica y favorecer una sensación general de bienestar."
   },
   {
     name: "Maderoterapia",
-    category: "body",
-    categoryLabel: "Corporales",
+    category: "massage",
+    categoryLabel: "Masajes",
     image: "maderoterapia.jpg",
     description: "Técnica que utiliza instrumentos de madera diseñados para realizar maniobras de masaje corporal."
   },
@@ -85,8 +85,8 @@ window.TIM_SERVICES = [
   },
   {
     name: "Reiki",
-    category: "massage",
-    categoryLabel: "Masajes",
+    category: "therapy",
+    categoryLabel: "Terapias",
     image: "reiki.jpg",
     description: "Práctica complementaria con imposición de manos que propone un espacio de calma y bienestar."
   },
@@ -141,8 +141,8 @@ window.TIM_SERVICES = [
   },
   {
     name: "Guasha facial",
-    category: "facial",
-    categoryLabel: "Faciales",
+    category: "massage",
+    categoryLabel: "Masajes",
     image: "guasha-facial.jpg",
     description: "Masaje facial con una herramienta suave de jade o cuarzo, realizado con maniobras adaptadas a la piel."
   },
@@ -162,36 +162,36 @@ window.TIM_SERVICES = [
   },
   {
     name: "Radiofrecuencia facial",
-    category: "facial",
-    categoryLabel: "Faciales",
+    category: "equipment",
+    categoryLabel: "Aparatología",
     image: "radiofrecuencia-facial.jpg",
     description: "Tratamiento estético no invasivo orientado a mejorar la apariencia de firmeza de la piel. La respuesta varía según cada persona."
   },
   {
     name: "Electroporación facial",
-    category: "facial",
-    categoryLabel: "Faciales",
+    category: "equipment",
+    categoryLabel: "Aparatología",
     image: "electroporacion-facial.jpg",
     description: "Tratamiento cosmético con pulsos que acompaña la aplicación de activos en la piel. La selección se realiza según evaluación profesional."
   },
   {
     name: "Radiofrecuencia corporal",
-    category: "body",
-    categoryLabel: "Corporales",
+    category: "equipment",
+    categoryLabel: "Aparatología",
     image: "radiofrecuencia-corporal.jpg",
     description: "Tratamiento estético corporal con radiofrecuencia, orientado al cuidado de la apariencia y firmeza de la piel."
   },
   {
     name: "Ozonoterapia",
-    category: "body",
-    categoryLabel: "Corporales",
+    category: "equipment",
+    categoryLabel: "Aparatología",
     image: "ozonoterapia.jpg",
     description: "El material compartido indica sesiones de 20 a 25 minutos en una cápsula especializada. Consultá previamente indicaciones y contraindicaciones con personal calificado."
   },
   {
     name: "Ventosas faciales",
-    category: "facial",
-    categoryLabel: "Faciales",
+    category: "massage",
+    categoryLabel: "Masajes",
     image: "ventosas-faciales.jpg",
     description: "Técnica facial con ventosas suaves, aplicada por personal capacitado y adaptada a cada tipo de piel."
   }
