@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f5f0">
+  <meta name="description" content="Masajes y terapias de bienestar en Recoleta, Buenos Aires. Encontrá tu pausa en TIM.">
+  <title>TIM — Terapia Integral de Masajes</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="TIM, ir al inicio">
+        <span class="brand-mark" aria-hidden="true">TIM</span>
+        <span class="brand-name"><strong>TIM</strong><span>TERAPIA INTEGRAL DE MASAJES</span></span>
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Tratamientos</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#visitanos">Encontranos</a>
+        <a class="nav-cta" href="#contacto">Reservar turno <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Activar modo oscuro" title="Activar modo oscuro">
+          <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.2 15.6A8.5 8.5 0 0 1 8.4 3.8 8.5 8.5 0 1 0 20.2 15.6Z"></path>
+          </svg>
+          <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path>
+          </svg>
+        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div class="hero-copy">
+          <p class="eyebrow">Un espacio para volver a vos</p>
+          <h1 id="hero-title">Tu pausa también es parte del camino.</h1>
+          <p>Masajes y terapias pensados para bajar el ritmo, soltar tensiones y recuperar tu bienestar.</p>
+          <div class="hero-actions">
+            <a class="button" href="#servicios">Descubrí nuestros masajes <span aria-hidden="true">→</span></a>
+            <a class="button button--outline" href="#visitanos">Conocé el espacio</a>
+          </div>
+          <div class="hero-note"><span aria-hidden="true">★★★★★</span> Un refugio de bienestar en Recoleta</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="welcome" aria-labelledby="welcome-title">
+      <div class="wrap welcome-inner">
+        <div>
+          <p class="eyebrow">Bienestar a tu manera</p>
+          <h2 id="welcome-title">Un momento para escuchar lo que tu cuerpo necesita.</h2>
+          <p class="intro">Cada persona llega con una historia distinta. En TIM combinamos experiencia, escucha y técnicas de masaje para que encuentres el cuidado que mejor te hace.</p>
+        </div>
+        <div class="welcome-aside">
+          <strong>Más de 8 años acompañando tu bienestar.</strong>
+          <p>Un equipo de terapeutas dedicado a crear una experiencia cercana, profesional y hecha a tu medida.</p>
+          <a class="text-link" href="#nosotros">Conocé nuestra historia <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="servicios" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Nuestros tratamientos</p>
+            <h2 id="services-title">Elegí cómo querés sentirte.</h2>
+          </div>
+          <p class="intro">Explorá nuestras terapias. Pasá por “Info” para conocer cada propuesta y consultanos para elegir la indicada para vos.</p>
+        </div>
+        <div class="service-toolbar">
+          <div class="service-filters" role="group" aria-label="Filtrar tratamientos">
+            <button class="service-filter is-active" type="button" data-filter="all" aria-pressed="true">Todos <span data-filter-count="all"></span></button>
+            <button class="service-filter" type="button" data-filter="massage" aria-pressed="false">Masajes <span data-filter-count="massage"></span></button>
+            <button class="service-filter" type="button" data-filter="body" aria-pressed="false">Corporales <span data-filter-count="body"></span></button>
+            <button class="service-filter" type="button" data-filter="facial" aria-pressed="false">Faciales <span data-filter-count="facial"></span></button>
+          </div>
+          <p class="service-results" id="service-results" aria-live="polite"></p>
+        </div>
+        <div class="service-grid" id="service-grid"></div>
+        <p class="service-note">Las terapias de bienestar no reemplazan la consulta médica. Duración y valores: consultanos al reservar.</p>
+      </div>
+    </section>
+
+    <section class="philosophy" id="nosotros" aria-labelledby="philosophy-title">
+      <div class="wrap philosophy-grid">
+        <div class="philosophy-image" role="img" aria-label="Un espacio cálido y tranquilo para relajarse"></div>
+        <div class="philosophy-copy">
+          <p class="eyebrow">Nuestra filosofía</p>
+          <h2 id="philosophy-title">Cuidarte no debería ser un lujo.</h2>
+          <p class="intro">Creemos que el bienestar se construye en los pequeños momentos. Por eso, cada sesión empieza con una conversación y continúa al ritmo que necesitás.</p>
+          <blockquote class="quote">“Una garantía de bienestar físico y emocional.”</blockquote>
+          <div class="values">
+            <div class="value"><strong>Escucha real</strong><span>Adaptamos cada sesión a vos.</span></div>
+            <div class="value"><strong>Manos expertas</strong><span>Terapeutas con experiencia y dedicación.</span></div>
+            <div class="value"><strong>Un lugar cálido</strong><span>Un espacio para bajar el ritmo.</span></div>
+            <div class="value"><strong>Cuidado integral</strong><span>Bienestar para el cuerpo y la mente.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="story" aria-labelledby="story-title">
+      <div class="wrap story-layout">
+        <div class="story-lead">
+          <p class="eyebrow">Un camino compartido</p>
+          <h2 id="story-title">Nuestra historia.</h2>
+          <p>Desde 2017, construimos un espacio de confianza para acompañar a quienes nos eligen.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <time datetime="2017">2017 · El comienzo</time>
+            <div><h3>Abrimos las puertas en Recoleta</h3><p>En Ayacucho 1250 nació TIM, con la idea de acercar el masaje terapéutico y el bienestar a cada vez más personas.</p></div>
+          </article>
+          <article class="timeline-item">
+            <time datetime="2019">2019 — 2022</time>
+            <div><h3>Una comunidad que crece</h3><p>En tiempos desafiantes, la confianza de nuestros clientes nos impulsó a fortalecernos y seguir cuidando el vínculo.</p></div>
+          </article>
+          <article class="timeline-item">
+            <time>Hoy</time>
+            <div><h3>Seguimos cerca</h3><p>Ampliamos nuestras terapias y cuidamos cada detalle para que siempre encuentres un momento para vos.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit" id="visitanos" aria-labelledby="visit-title">
+      <div class="wrap">
+        <div class="visit-heading">
+          <p class="eyebrow">Te esperamos</p>
+          <h2 id="visit-title">Un refugio en el corazón de Recoleta.</h2>
+        </div>
+        <div class="visit-grid">
+          <div class="visit-card">
+            <h3>Encontranos</h3>
+            <div class="detail"><span class="detail-icon" aria-hidden="true">⌖</span><p><strong>TIM Masajes</strong>Ayacucho 1250, Recoleta<br>Ciudad Autónoma de Buenos Aires</p></div>
+            <div class="detail"><span class="detail-icon" aria-hidden="true">◷</span><p><strong>Horarios</strong>Lunes a sábados, de 10:00 a 21:00 hs<br>Incluye feriados</p></div>
+            <div class="detail"><span class="detail-icon" aria-hidden="true">☎</span><p><strong>Reservas</strong><a href="tel:+5491123802901">(+54) 9 11 2380-2901</a></p></div>
+            <a class="text-link" href="https://maps.google.com/?q=Ayacucho+1250%2C+Recoleta%2C+Buenos+Aires" target="_blank" rel="noopener noreferrer">Cómo llegar <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="map-card">
+            <iframe title="Mapa de TIM Masajes en Recoleta" src="https://maps.google.com/maps?q=Ayacucho%201250%2C%20Recoleta%2C%20Buenos%20Aires&z=15&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <div class="map-label">
+              <p>Tu próxima pausa está más cerca de lo que pensás.</p>
+              <h3>Ayacucho 1250</h3>
+              <span>Recoleta · Buenos Aires</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contacto" aria-labelledby="contact-title">
+      <div class="wrap contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow">Hablemos</p>
+          <h2 id="contact-title">Tu momento de bienestar empieza acá.</h2>
+          <p>Dejanos tus datos y contanos qué tratamiento te interesa. Te ayudamos a coordinar tu visita por WhatsApp.</p>
+          <a class="contact-phone" href="https://wa.me/5491123802901" target="_blank" rel="noopener noreferrer">WhatsApp · 11 2380-2901 ↗</a>
+        </div>
+        <form class="contact-form" id="booking-form">
+          <div class="field">
+            <label for="name">Nombre</label>
+            <input id="name" name="name" autocomplete="name" placeholder="¿Cómo te llamás?" required>
+          </div>
+          <div class="field">
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="tu@email.com" required>
+          </div>
+          <div class="field field--wide">
+            <label for="service">¿Qué tratamiento te interesa?</label>
+            <select id="service" name="service">
+              <option value="">Elegí una opción</option>
+              <option value="asesoramiento">Quiero que me asesoren</option>
+            </select>
+          </div>
+          <div class="field field--wide">
+            <label for="message">Mensaje</label>
+            <textarea id="message" name="message" placeholder="Contanos qué día u horario te queda cómodo."></textarea>
+          </div>
+          <p class="form-note">Al enviar, se abrirá WhatsApp con tu consulta lista para mandar.</p>
+          <button class="button" type="submit">Coordinar por WhatsApp <span aria-hidden="true">↗</span></button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year"></span> TIM · Terapia Integral de Masajes</p>
+      <p>Hecho con cuidado en Recoleta, Buenos Aires.</p>
+    </div>
+  </footer>
+  <a class="whatsapp" href="https://wa.me/5491123802901" target="_blank" rel="noopener noreferrer" aria-label="Reservar un turno por WhatsApp">WA</a>
+  <script src="js/services.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
